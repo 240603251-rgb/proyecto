@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title%} de inicio {% endblock %}
+{% block content %}
+
+   <main class="contenido-principal contenedor">
+      <div>
+        <p class="contenedor-parrafo">Hay quienes tienden a pensar que en un problema grande y complejo su participación no tendría ningún impacto, pero en una comunidad de muchas personas si se logra que todos colaboren para un objetivo común, el impacto de las acciones de todas las personas se acumula y es ahí donde se produce el cambio</p>
+        
+        <p class="contenedor-parrafo">Existen acciones que cada persona puede realizar individualmente </p>
+    </div>
+    
+    <div class="valve">
+        <img src="{{url_for('static', filename='img/bombardeenPeru.jpg')}}" alt="">
+    </div>
+    <p class="contenedor-parrafo">Estas son algunas acciones que cualquiera puede realizar y que se pueden aplicar en el cecytej</p>
+    <p class="contenedor-parrafo">-Optimizar el riego de plantas con tecnicas como el riego frio, que consiste en regar en la mañana o noche para minimizar la evaporación con la luz solar y que el agua se absorba mejor y la planta requiera menos riegos</p>
+    <p class="contenedor-parrafo">Riego "Mulch", es otra tecnica de riego eficiente que trata de poner un material organico en el suelo cerca de l aplanta para mejorar la retención de humedad, cabe mencionar que usar tecnicas de riego eficientes si podria ser significativo en nuestro plantel ya que hay mas de 200 arboles, arbustos y plantas que requieren cuiados constantes</p>
+    <p class="contenedor-parrafo">Monitoreo constante, es necesario tener a raya y cuantificado el consumo de agua, quizas sea lo mas importante para mejorar el aprovechamiento del agua</p>    
+    <p class="contenedor-parrafo">Evitar malas practicas con el uso de los recursos hídricos, es común usar agua agua cuando no es necesario en la limpieza o por carpicho, cosas mas pequeñas como tener una buena técnica de lavado de manos o no usar demasiada agua para lo que si es necesario a la larga reducirá el consumo de agua en la escuela</p>
+</main>
+{% endblock %}

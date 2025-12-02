@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+{% block title%} de inicio {% endblock %}
+{% block content %}
+    
+ <main class="contenido-principal contenedor">
+        <h2 class="text-center">Galeria</h2>
+        <ul class="galeria">
+            <li>
+                <a href="{{url_for('static', filename='img/galeria1.webp')}}">
+                    <img src="{{url_for('static', filename='img/galeria1.webp')}}"alt="">
+                </a>
+            </li>
+            <li>
+                <a href="{{url_for('static', filename='img/galeria2.png')}}">
+                    <img src="{{url_for('static', filename='img/galeria2.png')}}" alt="">
+                </a>
+            </li>
+            <li>
+                <a href="{{url_for('static', filename='img/galeria3.jpg')}}">
+                    <img src="{{url_for('static', filename='img/galeria3.jpg')}}" alt="">
+                </a>
+            </li>
+            <li>
+                <a href="{{url_for('static', filename='img/galeria4.jpg')}}">
+                    <img src="{{url_for('static', filename='img/galeria4.jpg')}}" alt="">
+                </a>
+            </li>
+            <li>
+                <a href="{{url_for('static', filename='img/galeria5.webp')}}">
+                    <img src="{{url_for('static', filename='img/galeria5.webp')}}" alt="">
+                </a>
+            </li>
+            <li>
+                <a href="{{url_for('static', filename='img/sper.jpg')}}" >
+                    <img src="{{url_for('static', filename='img/sper.jpg')}}" alt="">
+                </a>
+            </li>
+            <li>
+                <a href="img/galeria_07.jpg">
+                    <img src="img/galeria_07.jpg" alt="">
+                </a>
+            </li>
+            <li>
+                <a href="img/galeria_08.jpg">
+                    <img src="img/galeria_08.jpg" alt="">
+                </a>
+            </li>
+            <li>
+                <a href="img/galeria_09.jpg">
+                    <img src="img/galeria_09.jpg" alt="">
+                </a>
+            </li>
+            
+        </ul>
+    
+    </main>
+
+{% endblock %}

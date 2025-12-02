@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block title%} de inicio {% endblock %}
+{% block content %}
+    
+ <main class="contenido-principal contenedor">
+        <h2 class="text-center">Sobre nosotros</h2>
+        <div class="contenido-nosotros">
+            <div class="imagen">
+                <img src="{{url_for('static', filename='img/aguamano.jpg')}}" alt="">
+            </div>
+            <div class="informacion-nosotros">
+                <p>Nuesta intención con este proyecto es hacer una campaña de concientización para mejorar el aprovechamiento de los recuros hídricos en nuestra comunida, y especificamente en nuestra escuela, escogimos este tema ya que notamos la problematica de la falta de agua en el plantel y vimos posible el buscar soluciones.</p>
+                <p>Buscamos, con ayuda de una página web, que las personas encuentren y tengan acceso a información para que todos juntos, como comunidad, podamos hacer algo para controlar el problema de la disponibilidad del agua.</p>
+            </div>
+        </div>
+    </main>
+
+
+{% endblock %}

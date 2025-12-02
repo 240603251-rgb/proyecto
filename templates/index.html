@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+{% block title%} de inicio {% endblock %}
+{% block content %}
+
+    <header>
+        <h1 class="nombre-sitio">Cuidado <span>del agua</span></h1>
+    </header>
+
+    <div class="hero"></div>
+    <div>
+   <p class="contenedor-parrafo">Lo primero para mejorar el aprovechamiento del agua es la educación, es vital concientizar a los alumnos y personas en general acerca del uso responsable del agua, cosas como realizar campañas informativas, supervisar el uso del agua, dar mantenimiento a tuberias, y remplazar objetos que utilizen el agua por otros de mayor eficiencia, por ejemplo inodoros de doble descarga, un sistema de captación de agua tambien seria beneficioso, pero con las condiciones climaticas de nuestri municipio, probablemente no sea muy utilizado.
+       
+       Aunque nos enfocamos en una problematica de nuestra escuela, existen causas mas profundas de la escasez de agua y que afectan a toda la comunidad en egeneral.
+En nuestra zona norte de jalisco, las lluvias son muy escazas por casi la totalidad del año, pero la disponibilidad de las fuentes subterraneas es alta, eso significa que dependemos casi totalmente de pozos y cuerpos de agua subterreaneos, por lo que un paso crucial para asegurar la disponibilidad del agua es evitar la contaminacion de estas fuentes hidricas, por que si nos quedamos sin ellas podriamos caer en un muy grave problema con la disponibilidad del agua, entonces es importante que todos nosotros cuidemos los recursos de agua en nuestra comunidad para evitar que los problemas con la disponibilad del agua se extiendan, algunas cosas hacer para evitar la contaminacion en los cuerpos de agua son:
+
+<p class="contenedor-parrafo">-Evitar verter aceites y grasas de cocina, es común que muchas personas tiren el aceite usado al drenaje, siendo que un solo litro de aceite puede contaminar hasta 1000 litros de agua</p>
+<div class="valve">
+     <img src="{{url_for('static', filename='img/uffReferenciaaValve.jpg')}}" alt="">
+</div>
+<p class="contenedor-parrafo">-No tirar medicamentos vencidos, existen puntos de recolección para estos tipos de deshechos que pueden ser altamente contaminantes-Evitar tirar y usar en exeso productos quimicos como pinturas, disolventes o quimicos para jardines y barbechos </p>
+<p class="contenedor-parrafo">-Escojer productos de limpieza que no contaminen tanto</p>
+<p class="contenedor-parrafo">-Evitar tirar deshechos solidos como plasticos, metales, algunos papeles y cosas que puedan causar obstruscciones o acumularse en cuerpos de agua</p>
+   </div>
+   <section class="sobre-nosotros">
+        <div class="contenedor sobre-nosotros-grid">
+            <div class="texto-nosotros">
+                <h2>Notas y articulos</h2>
+                <p>El agua es el recurso más esencial para la vida, pero también uno de los más amenazados por la contaminación, el desperdicio y el cambio climático. En México y el mundo, cada vez más comunidades enfrentan retos relacionados con su acceso y calidad, lo que convierte su cuidado en una responsabilidad compartida. Las siguientes notas y artículos reúnen acontecimientos recientes, iniciativas comunitarias y avances legales que reflejan cómo distintos sectores —gobiernos, organizaciones y ciudadanos— están respondiendo a esta crisis.</p>
+            </div>
+        </div>
+   </section>
+
+    <main class="contenido-principal contenedor">
+        <div class="listado-productos">
+            <div class="producto">
+                <img src="{{url_for('static', filename='img/')}}" alt="">
+                <div class="texto-producto">
+                    <h3 class="centro">Notas</h3>
+                    <li>Premio al Fondo de Agua de La Laguna (noviembre 2025)
+La iniciativa recibió un galardón en los Bóscares 2025 por su compromiso con la sostenibilidad hídrica y la protección del Río Nazas.
+</li>
+                    <li>Nueva legislación en Durango (octubre 2025)
+Se sancionará con hasta 6 años de prisión a quienes hagan mal uso del agua, incluyendo distribución sin autorización o falta de desinfección.
+</li>
+                    <li>Festival del Agua en Torreón (septiembre 2025)
+Evento cultural con música y concursos para celebrar el Día Interamericano del Agua.
+</li>
+                    <li>Organizaciones en Puebla ganan amparos contra concesiones de agua (noviembre 2025)
+Se reconoció el incumplimiento en saneamiento hídrico por parte de empresas privadas.
+</li>
+                    <li>Productores venden agua a municipios (noviembre 2025)
+En México, productores con concesiones de agua para riego obtienen hasta 300 millones de pesos anuales al venderla.
+</li>
+                    <li>Creación del primer Gabinete de Agua en CDMX (noviembre 2025)
+Marca un giro en la gestión hídrica a nivel local.
+</li>
+                    <li>- Reforma hídrica en México (octubre 2025)
+El gobierno impulsa cambios legales para fortalecer el derecho humano al agua y la rectoría del Estado.
+</li>
+            <h3 class="centro">Articulos</h3>
+            <li>- “El Agua: Pilar Fundamental para la Sostenibilidad del Futuro” (2024)
+Publicado por la Universidad Autónoma de Nuevo León, analiza la escasez de agua, el cambio climático y la importancia de la educación ambiental en la conservación.
+</li>
+            <li>- “Recapitulemos los hitos sobre agua y medio ambiente de 2024” (diciembre 2024)
+Agua.org.mx recopiló los principales avances y retos en México y el mundo, incluyendo conferencias internacionales y políticas nacionales.
+</li>
+                </div>
+            </div>
+        </div>
+    </main>
+
+{% endblock %}
